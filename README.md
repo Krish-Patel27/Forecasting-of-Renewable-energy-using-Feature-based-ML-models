@@ -104,6 +104,8 @@ python process_data.py
 2. **Option A — Google Drive**:
    ```python
    Add the dataset from release and save in your Google drive as mentioned below
+
+   
    from google.colab import drive
    drive.mount('/content/drive')
    DATA_DIR = '/content/drive/MyDrive/Electricity Demand, Solar and Wind Generation Data'

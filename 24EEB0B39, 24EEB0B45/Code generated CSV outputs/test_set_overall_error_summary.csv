@@ -1,0 +1,4 @@
+,MAE (MW),RMSE (MW),WAPE (%),Daytime MAPE (%),Capacity NMAE (%),R2 Score,MAPE (%)
+Solar,2217.4,5422.3,14.19,63.61,3.43,0.9251,
+Wind,408.74,572.76,4.6,,1.39,0.99,6.17
+Total Renewable,2376.7,5452.07,9.69,,2.92,0.9218,7.73

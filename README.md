@@ -76,28 +76,6 @@ All curated high-resolution charts are stored in `24EEB0B39, 24EEB0B45/Graphs/`:
 
 ---
 
-## 📁 Repository Structure
-
-```text
-├── README.md
-├── Renewable_Energy_Forecasting.ipynb               # End-to-end Google Colab / Jupyter notebook
-├── Renewable_Energy_Forecasting_Official_Report.pdf # Formal monochrome technical project report
-├── Renewable_Energy_Forecasting_Presentation.pptx   # Project presentation deck
-├── process_data.py                                  # Raw 10s SCADA Excel -> 1h CSV preprocessing
-├── generate_deliverables.py                         # Full ML training, evaluation, CSV & plot generation
-├── render_clean_plots.py                            # High-DPI plot rendering script
-├── generate_academic_plots.py                       # Monochrome figures for the official report
-├── build_official_report.py                         # ReportLab script to compile the PDF report
-├── generate_notebook.py                             # Script that builds the Colab notebook
-├── pre2024_hourly_solar_wind.csv                    # Cached clean hourly data (Sep 2021 – Dec 2023)
-├── jan2024_jun2025_solar_wind.csv                   # Cached clean hourly test data (Jan 2024 – Jun 2025)
-└── 24EEB0B39, 24EEB0B45/
-    ├── Code generated CSV outputs/                  # Error CSVs, 1-month forecast & benchmark metrics
-    ├── Dataset/                                     # 29 raw SCADA Excel workbooks
-    ├── Graphs/                                      # 8 curated 300-DPI plots
-    ├── Python Code.ipynb                            # Google Colab notebook
-    └── Report.pdf                                   # Official project report
-```
 
 ---
 

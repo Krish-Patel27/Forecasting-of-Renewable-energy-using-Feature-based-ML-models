@@ -125,14 +125,10 @@ python process_data.py
 1. Open [Google Colab](https://colab.research.google.com/) and upload `Renewable_Energy_Forecasting.ipynb`.
 2. **Option A — Google Drive**:
    ```python
+   Add the dataset from release and save in your Google drive as mentioned below
    from google.colab import drive
    drive.mount('/content/drive')
    DATA_DIR = '/content/drive/MyDrive/Electricity Demand, Solar and Wind Generation Data'
-   ```
-3. **Option B — Uploaded ZIP / CSVs**:
-   Upload `pre2024_hourly_solar_wind.csv` and `jan2024_jun2025_solar_wind.csv` (or your dataset `.zip`) to the Colab session and set:
-   ```python
-   DATA_DIR = './'
    ```
 4. Run all cells sequentially.
 
@@ -148,7 +144,3 @@ Located in `24EEB0B39, 24EEB0B45/Code generated CSV outputs/`:
 - **`test_set_overall_error_summary.csv`** — Aggregated test-set metrics summary.
 
 ---
-
-## ⚠️ Note for GitHub Upload
-
-The 29 raw `.xlsx` SCADA files total **~1.3 GB** (some individual files are ~48 MB). Standard GitHub repositories have a 100 MB per-file limit and recommend keeping repository size light. Consider excluding `*.xlsx` and `24EEB0B39, 24EEB0B45/Dataset/` via `.gitignore` (or using Git LFS) while keeping the preprocessed `.csv` files, notebooks, scripts, plots, and PDF report in the repository.
